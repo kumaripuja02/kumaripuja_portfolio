@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <link
+    rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+
+</head>
+
+<body>
+  <!-- ===== NAVBAR ===== -->
+  <nav>
+    <h1>Parichay</h1>
+    <ul>
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+     
+    </ul>
+  </nav>
+
+  <!-- ===== HOME ===== -->
+   <!-- ===== HOME SECTION ===== -->
+<section id="home" class="home-section">
+    <div class="home-container">
+  
+      <!-- LEFT TEXT -->
+      <div class="home-text">
+        <h1>Hi, I'm Puja</h1>
+        <p>A passionate Web Developer creating beautiful and functional websites.</p>
+      </div>
+  
+      <!-- RIGHT IMAGE -->
+      <div class="home-image">
+        <img src="images/profileimage copy.jpeg" alt="profile photo">
+      </div>
+  
+    </div>
+  </section>
+  
+  <!-- <section id="home" class="home">
+    <div class="text">
+      <h2>Hi, I'm Puja</h2>
+      <p>A passionate Web Developer creating beautiful and functional websites.</p>
+    </div>
+    <img src="images/profileimage copy.jpeg" alt="Profile" />
+  </section> -->
+
+  <!-- ===== ABOUT ===== -->
+  <section id="about" class="about-section">
+    <div class="about-container">
+      <div class="about-image">
+        <img src="images/profileimage copy.jpeg" alt="About Image" />
+      </div>
+  
+      <div class="about-content">
+        <h2>About me</h2>
+        <p>
+          "Hello! I am an undergraduate student at Bihar Engineering University.I have a keen interest in competitive programming and problem-solving. I enjoy tackling
+          complex challenges and finding efficient solutions."
+        </p>
+  
+        <!-- Tabs -->
+        <div class="about-tabs">
+          <button class="tab-btn active" onclick="openTab(event, 'skillsTab')">Skills</button>
+          <button class="tab-btn" onclick="openTab(event, 'experienceTab')">Experience</button>
+          <button class="tab-btn" onclick="openTab(event, 'educationTab')">Education</button>
+        </div>
+  
+        <!-- Skills Tab -->
+        <div id="skillsTab" class="tab-content active">
+          
+          <h4 class="tab-title">Front-End Developer</h4>
+          <p>Proficient in front-end development with expertise in HTML, CSS, and JavaScript</p>
+  
+          <h4 class="tab-title">Problem Solver</h4>
+          <p>Skilled in applying problem-solving techniques to effectively resolve complex challenges</p>
+        </div>
+  
+        <!-- Experience Tab -->
+        <div id="experienceTab" class="tab-content">
+          <h4 class="tab-title">2023–Current</h4>
+          <p>Developing fully functional web applications</p>
+  
+          <h4 class="tab-title">2024–Current</h4>
+          <p>Designing Web/App interfaces</p>
+  
+          <h4 class="tab-title">2023–Current</h4>
+          <p>Solved 500+ algorithm-based problems</p>
+        </div>
+  
+        <!-- Education Tab -->
+        <div id="educationTab" class="tab-content">
+          <h4 class="tab-title">2020–2021</h4>
+          <p>Completed 10th grade with 92% from ST. Paul's Academy, Patna(India)</p>
+  
+          <h4 class="tab-title">2021–2023</h4>
+          <p>Completed 12th grade with 85.5% from Carmel High School, Patna(India)</p>
+  
+          <h4 class="tab-title">2023–Current</h4>
+          <p>Currently pursuing B.Tech in CSE at GEC Vaishali with a CGPA of 8.69 (till 3rd semester)</p>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- ===== PROJECTS ===== -->
+  <section id="projects" class="projects-section">
+    <h2 class="section-title">My Work</h2>
+  
+    <div class="projects-slider">
+      <div class="project-card">
+        <img src="images/portfoliowork.jpg" alt="Project 1">
+        <div class="project-overlay">
+            <h3>Portfolio Website</h3>
+            <p>A modern responsive portfolio.</p>
+            <a href="#" class="project-link">
+              <i class="fa-solid fa-arrow-up-right-from-square"></i>
+            </a>
+          </div>
+      </div>
+  
+      <div class="project-card">
+        <img src="images/habitTrackerwork.jpg" alt="Project 2">
+        <div class="project-overlay">
+            <h3>Purja</h3>
+            <p>A habit tracker website.</p>
+            <a href="#" class="project-link">
+              <i class="fa-solid fa-arrow-up-right-from-square"></i>
+            </a>
+          </div>
+      </div>
+  
+      <div class="project-card">
+        <img src="images/animationwork.jpg" alt="Project 3">
+        <div class="project-overlay">
+            <h3>Sorting visualizer</h3>
+            <p>A website that tells you about sorting algorithm.</p>
+            <a href="#" class="project-link">
+              <i class="fa-solid fa-arrow-up-right-from-square"></i>
+            </a>
+          </div>
+      </div>
+      <div class="project-card">
+        <img src="images/tictac.jpg" alt="Project 3">
+        <div class="project-overlay">
+            <h3>Tic-tac-Toe</h3>
+            <p>A fun game website.</p>
+            <a href="#" class="project-link">
+              <i class="fa-solid fa-arrow-up-right-from-square"></i>
+            </a>
+          </div>
+      </div>
+  
+    </div>
+  </section>
+  
+
+  <!-- ===== CONTACT ===== -->
+<section id="contact" class="contact-section">
+    <div class="contact-container">
+      
+      <!-- LEFT SIDE -->
+      <div class="contact-left">
+        <h2 class="section-title">Contact Me</h2>
+        <p class="contact-description">
+          Let's connect! Feel free to reach out for collaborations or just a friendly chat.
+        </p>
+  
+        <div class="contact-details">
+          <p><i class="fas fa-paper-plane"></i> kumaripuja.200605@gmail.com</p>
+          <p><i class="fas fa-phone-alt"></i> +91 9800000000</p>
+  
+          <div class="social-icons">
+            <a href="#" target="_blank"><i class="fab fa-instagram"></i></a>
+            <a href="https://www.linkedin.com/in/puja-kumari-827419289/" target="_blank"><i class="fab fa-linkedin"></i></a>
+            <a href="https://github.com/kumaripuja02" target="_blank"><i class="fab fa-github"></i></a>
+          </div>
+        </div>
+  
+        <!-- DOWNLOAD CV BUTTON -->
+        <a href="Resume/Puja.pdf" download class="btn btn2">Download CV</a>
+  
+      </div>
+  
+      <!-- RIGHT SIDE — CONTACT FORM -->
+      <div class="contact-right">
+        <form>
+          <input type="text" name="name" placeholder="Your Name" required />
+          <input type="email" name="email" placeholder="Your Email" required />
+          <textarea name="message" rows="6" placeholder="Your Message" required></textarea>
+          <button type="submit" class="btn">Submit</button>
+        </form>
+      </div>
+  
+    </div>
+  </section>
+  
+  
+
+
+  <!-- ===== FOOTER ===== -->
+  <footer>
+    © 2025 Puja | All Rights Reserved
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
